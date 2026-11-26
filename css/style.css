@@ -1,0 +1,532 @@
+/* --------------------Global Styles------------------------ */
+@font-face {
+    font-family: 'Chakra Petch';
+    src: url(../fonts/Chakra_Petch/ChakraPetch-Regular.ttf);
+}
+@font-face {
+    font-family: 'Days One';
+    src: url(../fonts/Days_One/DaysOne-Regular.ttf);
+}
+body{
+    font-family:'Chakra Petch';
+}
+h1,h2,h3,h4,h5,h6{
+    font-family:'Days One';
+}
+button{
+    background-color: transparent;
+}
+html{
+    scroll-padding:74.4px;
+}
+:root{
+    --main-clr:#cbfe1c;
+    --main-light-clr:#f1f1f1;
+    --second-clr:#0B0E13;
+    --blue-black:#1a1a1a;
+    --main-border-bg:#1e2939;
+    --gray-shade-1:#d1d5dc;
+    --gray-shade-2:#99a1af;
+    --gray-shade-3:#364153;
+    --gray-shade-4:#4a5565;
+    --forest-green:#364c20b0;
+    --cotact-sec:#0F1624;
+}
+
+
+
+
+/* body{
+    height: 10000px;
+} */
+
+
+/* -------width and height--------- */
+.hero-img-ratio{
+    width: 568px;
+    height: 384px;
+}
+.hero-right-cont-layer-ratio{
+    width: 172px;
+    height: 90px;
+}
+/* -------------------------------- */
+
+/* -----------spacing------------- */
+.me-32{
+    margin-right: 32px;
+}
+.mt-32{
+    margin-top: 32px;
+}
+.mb-32{
+    margin-bottom: 32px;
+}
+.mb-24{
+    margin-bottom: 32px;
+}
+.mb-12{
+    margin-bottom: 12px;
+}
+.mb-64{
+    margin-bottom: 64px;
+}
+.py-hero{
+    padding: 120px 0 64px 0;
+}
+.py-64{
+    padding-block: 64px;
+}
+.p-32{
+    padding: 32px;
+}
+.p-inputs{
+    padding:12px 16px 12px 16px;
+}
+.py-96-sections{
+    padding-block:96px;
+}
+.px-32{
+    padding-inline: 32px;
+}
+.pt-32{
+    padding-top: 32px;
+}
+.ls-wide {
+    letter-spacing: 0.2em;
+}
+/* ------------------------------- */
+
+/* -----------fonts------------- */
+.fs-60{
+    font-size: 60px;
+}
+.fs-12{
+    font-size: 12px;
+}
+.fs-14{
+    font-size: 14px;
+}
+.fs-18{
+    font-size: 18px;
+}
+.fs-20{
+    font-size: 20px;
+}
+.fs-48{
+    font-size: 48px;
+}
+/* ----------------------------- */
+
+/* -----------used colors--------- */
+.bg-dark-sec{
+    background-color: var(--second-clr);
+}
+.bg-forest-green{
+    background-color: var(--forest-green);
+}
+.bg-main {
+    background-color: var(--main-clr);
+}
+.bg-gray-shade-3 {
+    background-color: var(--gray-shade-3);
+}
+.bg-main-gray{
+    background-color: var(--main-border-bg);
+}
+.bg-blue-black{
+    background-color: var(--blue-black);
+}
+.bg-contact-sec{
+    background-color: var(--cotact-sec);
+}
+.border-b-zinc{
+    border-bottom:1px solid var(--main-border-bg);
+}
+.border-full-zinc{
+    border:1px solid var(--main-border-bg);
+}
+.bg-zinc{
+    background-color: var(--main-border-bg);
+}
+.border-full-mainclr-2{
+    border:2px solid var(--main-clr);
+}
+.border-full-inputs{
+    border:1px solid var(--gray-shade-4);
+}
+.text-main{
+    color: var(--main-clr);
+}
+.text-gray-shade-3{
+    color: var(--gray-shade-3);
+}
+.text-main-light{
+    color: var(--main-light-clr);
+}
+.text-second{
+    color: var(--second-clr);
+}
+.text-gray-shade-1{
+    color: var(--gray-shade-1);
+}
+.text-gray-shade-2{
+    color: var(--gray-shade-2);
+}
+
+
+/* ------------------------------- */
+
+/* --------------------------------------------------------- */
+/* #region Navbar Section */
+#mynav .navbar-nav .nav-link.active,
+.navbar-nav .nav-link.show{
+    color: var(--main-clr);
+
+}
+#mynav.navbar-dark,
+.navbar[data-bs-theme=dark] {
+    --bs-navbar-color:white;
+}
+#mynav .nav-link:hover , #mynav button i:hover{
+    color: var(--main-clr);
+}
+#mynav button i{
+    font-size: 1.125rem;
+}
+#mynav .navbar-brand{
+    color: var(--main-clr);
+}
+.btn.shiny-btn{
+    position: relative;
+    overflow: hidden;
+}
+
+.shiny-btn::before{
+    content: '';
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(90deg, #0000, #fff9, #0000);
+    position: absolute;
+    left:-100%;
+    top:0;
+    transition: left 0.6s;
+}
+#mynav .btn{
+    background-color: var(--main-clr);
+    color: var(--second-clr);
+}
+.btn.shiny-btn:hover::before{
+    left:100%;
+}
+/* #endregion  */
+/* #region Hero Section */
+.my-hero-sec{
+    background:linear-gradient(#000000e0,#000000e0), url(../images/hero-bg.jpg) center/cover;
+
+}
+#hero .hero-btns button:nth-child(1){
+background-color: var(--main-clr);
+}
+#hero .hero-btns button:nth-child(2){
+border:2px solid var(--main-clr);
+}
+#hero .hero-btns button:nth-child(2):hover{
+    background-color: var(--main-clr);
+    color: var(--second-clr);
+}
+.hero-image-holder{
+    border: 4px solid var(--main-clr);
+}
+.hero-right-content .hero-right-cont-layer-ratio{
+    transform: translate(-25px,25px);
+
+}
+/* #endregion */
+/* #region Latest Games Section */
+.main-heading p:first-child{
+    position:relative;
+    width: fit-content;
+    margin: auto;
+}
+.main-heading p:first-child::before{
+    content:'';
+    width: 64px;
+    height: 2px;
+    background-image:linear-gradient(to right,transparent 0%,var(--main-clr) 50%,var(--main-clr) 100%);
+    position: absolute;
+    left:-80px;
+    top:50%;
+    transform: translateY(-50%);
+    
+}
+.main-heading p:first-child::after{
+    content:'';
+    width: 64px;
+    height: 2px;
+    background-image:linear-gradient(to left,transparent 0%,var(--main-clr) 50%,var(--main-clr) 100%);
+    position: absolute;
+    right:-80px;
+    top:50%;
+    transform: translateY(-50%);
+    
+}
+.fig-inner-content h3{
+    font-family: 'Chakra Petch';
+}
+.fig-inner-content .fig-img-holder{
+aspect-ratio: 39 / 28;
+}
+.fig-cont-layer{
+background-image: linear-gradient(to top, #cbfe1ccc 0%, #cbfe1c66 35%, #cbfe1c00 70%);
+opacity:0;
+transition: opacity 0.3s;
+}
+.fig-cont-layer  .fig-upper-content {
+    position: relative;
+    top:-60px;
+    bottom:-60px;
+    transition: top 0.3s;
+}
+.fig-cont-layer h3{
+    position: relative;
+    bottom:-60px;
+    transition:bottom 0.3s;
+}
+
+.fig-inner-content:hover .fig-cont-layer{
+    opacity: 1;
+}
+.fig-img-holder img{
+    transition: transform 0.4s;
+}
+.fig-inner-content:hover img{
+    transform: scale(1.1);
+}
+.fig-inner-content:hover .fig-upper-content{
+    top:0;
+}
+.fig-inner-content:hover h3{
+    bottom: 0;
+}
+.sec-2-slider-btns .control-btns button {
+    width: 54px;
+    height: 54px;
+    border: 2px solid var(--gray-shade-3);
+    transition: all 0.3s;
+}
+
+#latest-games .control-btns button:hover
+{
+    color: var(--main-clr);
+    border: 2px solid var(--main-clr);
+    
+}
+#latest-games .sec-2-slider-btns button.btn:last-child:hover{
+    background-color: var(--main-clr);
+    color: var(--second-clr);
+
+}
+#latest-games .carousel-control-prev:focus ,.carousel-control-next:focus{
+    color: var(--gray-shade-3);
+}
+
+/* #endregion */
+/* #region What We do Section */
+#what-we-do .card-item-inner .card-item-icon{
+    width: 64px;
+    height: 64px;
+    transition: background-color 0.3s;
+}
+#what-we-do .card-item-icon i{
+    transition: color 0.3s;
+}
+#what-we-do .card-item-inner{
+    aspect-ratio: 1/1;
+    transition: border 0.3s;
+}
+#what-we-do .card-item-inner:hover{
+    border:1px solid var(--main-clr);
+}
+#what-we-do .card-item-inner:hover .card-item-icon i{
+    color: var(--second-clr);
+}
+#what-we-do .card-item-inner:hover .card-item-icon{
+    background-color: var(--main-clr);
+}
+.bottom-right-arrow{
+    width: 0;
+    height: 0;
+    border-top: solid 15px transparent;
+    border-bottom: solid 15px var(--main-clr);
+    border-right: solid 15px var(--main-clr);
+    border-left: solid 15px transparent;
+    bottom: -15px;
+    right: -15px;
+    transition: all 0.3s;
+}
+.top-left-arrow{
+    width: 0;
+    height: 0;
+    border-top: solid 15px var(--main-clr);
+    border-bottom: solid 15px  transparent;
+    border-right: solid 15px  transparent;
+    border-left: solid 15px var(--main-clr);
+    top: -15px;
+    left: -15px;
+    transition: all 0.3s;
+
+}
+#what-we-do .card-item-inner:hover .top-left-arrow{
+    top: 15px;
+    left: 15px;
+}
+#what-we-do .card-item-inner:hover .bottom-right-arrow{
+    bottom: 15px;
+    right: 15px;
+}
+.what-we-do-sec-seperator::after{
+    content:'';
+    width:80%;
+    max-width: 600px;
+    height:2px;
+    background-image: linear-gradient(90deg, transparent, var(--main-clr)20%, var(--main-clr)80%, transparent);
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%);
+    box-shadow: 0 0 10px var(--main-clr);
+}
+/* #endregion */
+/* #region Branding Animation Section */
+#brading-animation{
+    position: relative;
+}
+.sponsers-cards-images{
+    mask-image: linear-gradient(to right, transparent, var(--second-clr) 15%, var(--second-clr) 85%, transparent);
+    position: relative;
+    z-index: 1;
+}
+.shiny-radial-gradient{
+    position: absolute;
+    z-index: 0;
+    /*
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0; 
+    */
+    inset: 0;
+    background-image: radial-gradient(ellipse 58% 64% at center,#cbfe1ccc 0%, #cbfe1c00 70%);
+}
+.sponsers-card-img-holder{
+    width: 96px;
+    height: 96px;
+}
+
+.sponsers-track-groups-1{
+    animation: 20s linear infinite scroll-left;
+}
+.sponsers-track-groups-2{
+    animation: 20s linear infinite scroll-right;
+}
+@keyframes scroll-left {
+    0% {
+        transform: translate(0)
+    }
+
+    100% {
+        transform: translate(-50%)
+    }
+}
+@keyframes scroll-right {
+    0% {
+        transform: translate(-50%)
+    }
+
+    100% {
+        transform: translate(0)
+    }
+}
+
+/* #endregion */
+/* #region Our Team Section */
+#our-team-members .team-member-card-inner .profile-image-holder{
+    aspect-ratio:284/320;
+}
+
+#our-team-members .left-cnt {
+    inset: 0;
+    padding: 24px 56px 24px 24px;    
+}
+.test-backdrop-layer{
+    position: absolute;
+    z-index: 4;
+    inset: 0;
+    transition: all .8s cubic-bezier(.4, 0, .2, 1);
+    backdrop-filter: grayscale(1) brightness(0.9);
+}
+#our-team-members .team-member-card-inner:hover .test-backdrop-layer {
+    backdrop-filter: grayscale(0) brightness(1);
+    transform: translateY(-100%);
+}
+
+#our-team-members .right-pos-cnt {
+    right: 15px;
+    bottom: 60px;
+    transform: rotate(90deg);
+}
+/* #endregion */
+/* # region Contact Us Section */
+.contact-icn{
+    width: 64px;
+    height: 64px;
+}
+.contact-icn-community{
+    width: 46px;
+    height:46px;
+}
+.community-card{
+    background-image: linear-gradient(to right, #cbfe1c 0%, #05df72 100%);
+}
+.contact-icn-community {
+    transition: background-color 0.15s;
+}
+.contact-icn-community:hover {
+    background-color: #0b0e13cc;
+}
+.form-control::placeholder {
+    color: #9399A2;
+}
+.form-select {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23f1f1f1' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+}
+textarea.form-control {
+    resize: none;
+}
+.btn.subbtn{
+    background-color: var(--main-clr);
+    color: var(--second-clr);
+
+}
+.support-part{
+    border-top: 1px solid var(--gray-shade-3)
+}
+.form-control:focus , .form-select:focus{
+    color: #9399A2;
+    background-color: var(--gray-shade-3);
+    border-color:var(--gray-shade-4);
+    box-shadow: 0 0 0 .09rem var(--main-clr);
+}
+/* #endregion */
+/* #region  Footer*/
+.copyrights-sec{
+    border-top: 1px solid var(--main-border-bg);
+}
+#footer-sec a{
+    transition: color 0.15s;
+}
+#footer-sec a:hover{
+    color: var(--main-clr);
+}
+/* #endregion */
